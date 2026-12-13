@@ -19,7 +19,7 @@ app.use(express.urlencoded({ extended: true }));
 // ── Legacy path redirect middleware ──────────────────────────────────────────────
 const LEGACY_REDIRECT_TARGET = 'https://naju-shooting-github-io-6.onrender.com';
 const legacyPaths = [
-  '/AAABBB.html','/AAA','/A01','/A02','/A03','/A04','/A05','/A06',
+  '/AAA','/A01','/A02','/A03','/A04','/A05','/A06',
   '/BBB','/B01','/B02','/B03','/B04','/B05'
 ];
 app.get(legacyPaths, (req, res) => {

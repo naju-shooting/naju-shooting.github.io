@@ -28,7 +28,7 @@
     // If not authenticated (any other page), redirect to login root.
     if (!isAuth) {
         alert('보안 인증이 필요합니다. 로그인 페이지로 이동합니다.');
-        window.location.replace('/');
+        window.location.replace(window.location.protocol === 'file:' ? 'index.html' : '/');
         return;
     }
     // Authenticated: allow access to all pages.
